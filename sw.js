@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quality-water-check-v4';
+const CACHE_NAME = 'quality-water-check-v5';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const STATIC_ASSETS = [
   './icons/favicon.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png',
   './icons/icon.svg'
 ];
